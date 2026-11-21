@@ -5,6 +5,16 @@ iPhone Safari Wi-Fi 傳圖與 BLE 傳圖電子紙徽章。
 適用板子：**ESP32-S3-ePaper-1.54G**（200 × 200，黑／白／紅／黃）。
 本專案是新製作的韌體，使用 Waveshare 官方螢幕驅動，並實作 Adafruit Bluefruit Connect 的圖片傳輸協定。
 
+## 硬體與韌體版本
+
+| 硬體 | 程式 | 用途 |
+| --- | --- | --- |
+| ESP32-S3-ePaper-1.54G 一體板 | [EpaperBLE](firmware/EpaperBLE/) | 下方說明的 Safari／BLE 傳圖、圖片明暗與按鍵 |
+| XIAO ESP32C3＋8-pin 1.54inch e-Paper Module (G) | [XiaoWeatherClock](firmware/XiaoWeatherClock/) | 宜蘭礁溪七段數字資訊鐘、Wi-Fi 設定 QR Code、網路氣溫與濕度 |
+| 同上外接硬體 | [Xiao154GTest](firmware/Xiao154GTest/) | USB 指令觸發的四色圖案與 Wi-Fi 掃描測試 |
+
+XIAO 的詳細接線、編譯與使用方式請看各自的 README。不同板子的韌體不可直接互刷。下方的傳圖操作與編譯指令對應 S3 一體板版本。
+
 ![ePaper Badge 傳圖頁面，使用四角標記測試圖](docs/preview.png)
 
 ## iPhone Safari 傳圖（建議）
